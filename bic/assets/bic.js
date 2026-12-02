@@ -189,7 +189,7 @@ var blocks = sec.querySelectorAll('.tw-b'), rail = sec.querySelectorAll('.tw-rai
 var el = function (c) { return sec.querySelector(c); };
 var hSt = el('.tw-st'), hLod = el('.tw-lod'), hPct = el('.tw-pct'), hPk = el('.tw-pk'), hTr = el('.tw-tr'), hBar = el('.tw-bar i');
 var ROM = ['I', 'II', 'III', 'IV', 'V'];
-var ST = [['LOD 100', 'Planificación'], ['LOD 200', 'Diseño y licitación'], ['LOD 300', 'Construcción'], ['LOD 500', 'Levantamiento as-built'], ['LOD 500 · 7D', 'Operación']];
+var ST = [['LOD 100 EAIM · DC', 'Planificación'], ['LOD 200 EAIM · DA · DB · DD', 'Diseño y licitación'], ['LOD 300 EAIM · CC · CM', 'Construcción'], ['LOD 500 EAIM · AB', 'Levantamiento as-built'], ['LOD 500 · 7D EAIM · PM y GM', 'Operación']];
 var G = '28,29,31', TQ = '98,191,180';
 var WB = 3, DB = 2, N = 15, FH = 0.34, H = N * FH, C = 0.866, S = 0.5;
 var W = 0, Hh = 0, s = 40, ox = 0, oy = 0, t = 0, tt = 0, vis = true, last = -1;
