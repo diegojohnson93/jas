@@ -230,3 +230,4 @@ html.nv-open{overflow:hidden}
 .hs-10 .hs-bar,.hs-10 .hs-bar+*{display:none}
 }
 .hs-10 .hs-p .mono{white-space:nowrap}
+.gal-i{pointer-events:none}.gal-i.on{z-index:1}.gal:hover .gal-i.on{filter:grayscale(0) contrast(1);transform:scale(1.04)}
