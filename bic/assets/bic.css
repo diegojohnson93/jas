@@ -208,3 +208,26 @@ form.tried input:invalid{border-bottom-color:#B3261E !important}
 .jb-q2,.jb-a2{box-sizing:border-box}
 .jb-a2{margin-left:56px;margin-right:6%}
 @media (max-width:900px){.jb-a2{margin-left:0;margin-right:8%}}
+/* JACA·BOX · Avance fotográfico (comparador por barrido) */
+.jb-sw{--x:50%;position:relative;overflow:hidden;background:#C9CDC4;aspect-ratio:4/3;border-radius:6px}
+.jb-sw svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.jb-sw-a,.jb-sw-b{position:absolute;inset:0}
+.jb-sw-a{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.jb-sw-h{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#F5F6F5;box-shadow:0 0 0 1px rgba(28,29,31,.15)}
+.jb-sw-h::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#F5F6F5;color:#1C1D1F;font:600 12px/30px 'Inter Tight',sans-serif;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.jb-sw-t{position:absolute;top:10px;left:10px;font-size:10px;background:#1C1D1F;color:#F5F6F5;padding:4px 8px;border-radius:3px}
+.jb-sw-tb{left:auto;right:10px;background:#62BFB4;color:#1C1D1F}
+.jb-sw-r{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.jb-sw-big{border-radius:10px;box-shadow:0 30px 60px rgba(28,29,31,.18)}
+.jb-sw-big .jb-sw-t{font-size:11px;top:16px;left:16px}.jb-sw-big .jb-sw-tb{left:auto;right:16px}
+.jb-sw-big .jb-sw-h::after{width:40px;height:40px;line-height:40px;font-size:14px}
+.jb-ft-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-size:11px;color:#5C5F63}
+.jb-ft-on{color:#1C1D1F;border-bottom:2px solid #62BFB4;padding-bottom:3px;margin-right:6px}
+.jb-ft-top>.mono:nth-child(2){margin-right:auto}
+.jb-ft-chip{border:1px solid #D3D6D6;border-radius:999px;padding:3px 9px;font-size:10px}
+.jb-ft{display:grid;grid-template-columns:1fr 170px;gap:14px;align-items:start}
+.jb-ft-tl{border:1px solid #D3D6D6;background:#fff}
+.jb-ft-m{display:flex;justify-content:space-between;gap:8px;padding:10px 12px;border-top:1px solid #D3D6D6;font-size:12px}
+.jb-ft-m:first-child{border-top:0;background:#EEF7F5}
+.jb-ft-m .mono{font-size:10px;color:#5C5F63}
+@media (max-width:760px){.jb-ft{grid-template-columns:1fr}.jb-ft-tl{display:none}}
