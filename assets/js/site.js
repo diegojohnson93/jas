@@ -159,3 +159,38 @@ for (var i = 0; i < ls.length; i++) { ls[i].addEventListener('click', function (
 document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); } });
 window.addEventListener('resize', function () { if (window.innerWidth > 900) { set(false); } });
 })();
+// JAS Peritajes: galerías de fotos por servicio (flechas, contador y deslizar en celular) y botón "Consultar Servicio"
+(function () {
+if (window.__galInit) { return; }
+window.__galInit = true;
+var gs = document.querySelectorAll('.gal');
+for (var g = 0; g < gs.length; g++) {
+(function (el) {
+var im = el.querySelectorAll('.gal-i'), c = el.querySelector('.gal-c'), i = 0;
+if (im.length < 2) { return; }
+var show = function (n) {
+i = (n + im.length) % im.length;
+for (var k = 0; k < im.length; k++) { im[k].classList.toggle('on', k === i); }
+if (c) { c.textContent = (i + 1) + ' / ' + im.length; }
+};
+var p = el.querySelector('.gal-p'), nx = el.querySelector('.gal-n');
+if (p) { p.addEventListener('click', function () { show(i - 1); }); }
+if (nx) { nx.addEventListener('click', function () { show(i + 1); }); }
+var x0 = null;
+el.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+el.addEventListener('touchend', function (e) {
+if (x0 === null) { return; }
+var dx = e.changedTouches[0].clientX - x0; x0 = null;
+if (Math.abs(dx) > 40) { show(dx < 0 ? i + 1 : i - 1); }
+}, { passive: true });
+})(gs[g]);
+}
+var bs = document.querySelectorAll('[data-svc]');
+for (var b = 0; b < bs.length; b++) {
+bs[b].addEventListener('click', function () {
+var v = this.getAttribute('data-svc'), sel = document.querySelector('#contacto select[name="servicio"]');
+if (!sel) { return; }
+for (var o = 0; o < sel.options.length; o++) { if (sel.options[o].text === v) { sel.selectedIndex = o; break; } }
+});
+}
+})();

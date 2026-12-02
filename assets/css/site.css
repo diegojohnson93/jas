@@ -205,3 +205,28 @@ form.tried input:invalid{border-bottom-color:#F2B8B5 !important}
 .nv-ft{display:flex;gap:12px;align-items:center;margin-top:40px}
 html.nv-open{overflow:hidden}
 }
+/* JAS Peritajes (dic 2026): "Desde 2017" bajo el logo, marquesina de especialidades y galerías de servicios */
+.logo-since{display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:0;line-height:1;color:#C9D3E4;border-top:1px solid rgba(201,211,228,.35);padding-top:6px}
+.logo-since .sp{display:block;width:.8em}
+.esp{margin:0 -24px 40px;overflow:hidden;padding:14px 0;border-top:1px solid rgba(201,211,228,.22);border-bottom:1px solid rgba(201,211,228,.22);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.esp-tr{display:flex;width:max-content;align-items:center;gap:28px;padding-left:28px;white-space:nowrap;color:#C9D3E4;font-size:12px}
+.esp-tr i{display:block;flex:none;width:6px;height:6px;background:#CFC6B4}
+.esp-tr.mq{animation-duration:80s}
+.gal{position:relative;overflow:hidden;background:#3A3C40}
+.gal-tr{position:absolute;inset:0}
+.gal-i{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .6s ease,filter .7s ease,transform .9s cubic-bezier(.2,.7,.1,1)}
+.gal-i.on{opacity:1}
+.gal-b{position:absolute;bottom:14px;width:44px;height:44px;box-sizing:border-box;border-radius:50%;border:1px solid rgba(243,242,239,.75);background:rgba(28,29,31,.45);color:#F3F2EF;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background-color .3s,border-color .3s}
+.gal-b:hover{background:#184078;border-color:#184078}
+.gal-p{right:66px}.gal-n{right:14px}
+.gal-c{position:absolute;left:14px;bottom:28px;color:#F3F2EF;font-size:11px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.hs-outer.hs-10{height:6000px}}}
+@media (max-width:760px){
+.hs-outer.hs-10{height:auto !important;padding-bottom:40px}
+.hs-10 .hs-in{position:static !important;height:auto !important;overflow:visible !important}
+.hs-10 .hs-track{animation:none !important;transform:none !important;flex-direction:column;width:auto !important;gap:56px}
+.hs-10 .hs-p{width:auto !important}
+.hs-10 .gal{min-height:240px !important}
+.hs-10 .hs-bar,.hs-10 .hs-bar+*{display:none}
+}
+.hs-10 .hs-p .mono{white-space:nowrap}
