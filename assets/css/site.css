@@ -242,3 +242,6 @@ html.nv-open{overflow:hidden}
 @keyframes wa-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (max-width:760px){.wa-fab{right:16px;bottom:16px;width:52px;height:52px}.wa-fab svg{width:27px;height:27px}.wa-fab span{display:none}}
 @media (prefers-reduced-motion:reduce){.wa-fab{animation:none}}
+/* Franja de clientes con logos en blanco */
+.cli img{opacity:.82}
+@media (max-width:760px){.cli .mq{gap:56px!important}.cli img{transform:scale(.8)}}
